@@ -1,0 +1,3 @@
+package labproject;
+
+@license(LGPL);

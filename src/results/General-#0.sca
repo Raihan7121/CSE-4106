@@ -1,0 +1,479 @@
+version 3
+run General-0-20251030-08:44:33-23232
+attr configname General
+attr datetime 20251030-08:44:33
+attr datetimef 20251030-084433
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network RingNetwork
+attr processid 23232
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network RingNetwork
+config sim-time-limit 30s
+config **.caesarShift 3
+config **.controllerInstallDelay 0.1s
+config **.R1_R2_weight 220
+config **.R2_R3_weight 1
+config **.R3_R4_weight 3
+config **.R4_R1_weight 2
+
+par RingNetwork.R1.east$o.channel typename "\"labproject.Link\""
+par RingNetwork.R1.east$o.channel disabled false
+attr mutable ""
+par RingNetwork.R1.east$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R1.east$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R1.east$o.channel ber 0
+attr mutable ""
+par RingNetwork.R1.east$o.channel per 0
+attr mutable ""
+par RingNetwork.R2.west$o.channel typename "\"labproject.Link\""
+par RingNetwork.R2.west$o.channel disabled false
+attr mutable ""
+par RingNetwork.R2.west$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R2.west$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R2.west$o.channel ber 0
+attr mutable ""
+par RingNetwork.R2.west$o.channel per 0
+attr mutable ""
+par RingNetwork.R2.east$o.channel typename "\"labproject.Link\""
+par RingNetwork.R2.east$o.channel disabled false
+attr mutable ""
+par RingNetwork.R2.east$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R2.east$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R2.east$o.channel ber 0
+attr mutable ""
+par RingNetwork.R2.east$o.channel per 0
+attr mutable ""
+par RingNetwork.R3.west$o.channel typename "\"labproject.Link\""
+par RingNetwork.R3.west$o.channel disabled false
+attr mutable ""
+par RingNetwork.R3.west$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R3.west$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R3.west$o.channel ber 0
+attr mutable ""
+par RingNetwork.R3.west$o.channel per 0
+attr mutable ""
+par RingNetwork.R3.east$o.channel typename "\"labproject.Link\""
+par RingNetwork.R3.east$o.channel disabled false
+attr mutable ""
+par RingNetwork.R3.east$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R3.east$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R3.east$o.channel ber 0
+attr mutable ""
+par RingNetwork.R3.east$o.channel per 0
+attr mutable ""
+par RingNetwork.R4.west$o.channel typename "\"labproject.Link\""
+par RingNetwork.R4.west$o.channel disabled false
+attr mutable ""
+par RingNetwork.R4.west$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R4.west$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R4.west$o.channel ber 0
+attr mutable ""
+par RingNetwork.R4.west$o.channel per 0
+attr mutable ""
+par RingNetwork.R4.east$o.channel typename "\"labproject.Link\""
+par RingNetwork.R4.east$o.channel disabled false
+attr mutable ""
+par RingNetwork.R4.east$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R4.east$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R4.east$o.channel ber 0
+attr mutable ""
+par RingNetwork.R4.east$o.channel per 0
+attr mutable ""
+par RingNetwork.R1.west$o.channel typename "\"labproject.Link\""
+par RingNetwork.R1.west$o.channel disabled false
+attr mutable ""
+par RingNetwork.R1.west$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R1.west$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R1.west$o.channel ber 0
+attr mutable ""
+par RingNetwork.R1.west$o.channel per 0
+attr mutable ""
+par RingNetwork.PC1.eth$o.channel typename "\"labproject.Link\""
+par RingNetwork.PC1.eth$o.channel disabled false
+attr mutable ""
+par RingNetwork.PC1.eth$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.PC1.eth$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.PC1.eth$o.channel ber 0
+attr mutable ""
+par RingNetwork.PC1.eth$o.channel per 0
+attr mutable ""
+par RingNetwork.R1.local$o[0].channel typename "\"labproject.Link\""
+par RingNetwork.R1.local$o[0].channel disabled false
+attr mutable ""
+par RingNetwork.R1.local$o[0].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R1.local$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R1.local$o[0].channel ber 0
+attr mutable ""
+par RingNetwork.R1.local$o[0].channel per 0
+attr mutable ""
+par RingNetwork.PC2.eth$o.channel typename "\"labproject.Link\""
+par RingNetwork.PC2.eth$o.channel disabled false
+attr mutable ""
+par RingNetwork.PC2.eth$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.PC2.eth$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.PC2.eth$o.channel ber 0
+attr mutable ""
+par RingNetwork.PC2.eth$o.channel per 0
+attr mutable ""
+par RingNetwork.R1.local$o[1].channel typename "\"labproject.Link\""
+par RingNetwork.R1.local$o[1].channel disabled false
+attr mutable ""
+par RingNetwork.R1.local$o[1].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R1.local$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R1.local$o[1].channel ber 0
+attr mutable ""
+par RingNetwork.R1.local$o[1].channel per 0
+attr mutable ""
+par RingNetwork.PC3.eth$o.channel typename "\"labproject.Link\""
+par RingNetwork.PC3.eth$o.channel disabled false
+attr mutable ""
+par RingNetwork.PC3.eth$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.PC3.eth$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.PC3.eth$o.channel ber 0
+attr mutable ""
+par RingNetwork.PC3.eth$o.channel per 0
+attr mutable ""
+par RingNetwork.R2.local$o[0].channel typename "\"labproject.Link\""
+par RingNetwork.R2.local$o[0].channel disabled false
+attr mutable ""
+par RingNetwork.R2.local$o[0].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R2.local$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R2.local$o[0].channel ber 0
+attr mutable ""
+par RingNetwork.R2.local$o[0].channel per 0
+attr mutable ""
+par RingNetwork.PC4.eth$o.channel typename "\"labproject.Link\""
+par RingNetwork.PC4.eth$o.channel disabled false
+attr mutable ""
+par RingNetwork.PC4.eth$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.PC4.eth$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.PC4.eth$o.channel ber 0
+attr mutable ""
+par RingNetwork.PC4.eth$o.channel per 0
+attr mutable ""
+par RingNetwork.R2.local$o[1].channel typename "\"labproject.Link\""
+par RingNetwork.R2.local$o[1].channel disabled false
+attr mutable ""
+par RingNetwork.R2.local$o[1].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R2.local$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R2.local$o[1].channel ber 0
+attr mutable ""
+par RingNetwork.R2.local$o[1].channel per 0
+attr mutable ""
+par RingNetwork.PC5.eth$o.channel typename "\"labproject.Link\""
+par RingNetwork.PC5.eth$o.channel disabled false
+attr mutable ""
+par RingNetwork.PC5.eth$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.PC5.eth$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.PC5.eth$o.channel ber 0
+attr mutable ""
+par RingNetwork.PC5.eth$o.channel per 0
+attr mutable ""
+par RingNetwork.R3.local$o[0].channel typename "\"labproject.Link\""
+par RingNetwork.R3.local$o[0].channel disabled false
+attr mutable ""
+par RingNetwork.R3.local$o[0].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R3.local$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R3.local$o[0].channel ber 0
+attr mutable ""
+par RingNetwork.R3.local$o[0].channel per 0
+attr mutable ""
+par RingNetwork.PC6.eth$o.channel typename "\"labproject.Link\""
+par RingNetwork.PC6.eth$o.channel disabled false
+attr mutable ""
+par RingNetwork.PC6.eth$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.PC6.eth$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.PC6.eth$o.channel ber 0
+attr mutable ""
+par RingNetwork.PC6.eth$o.channel per 0
+attr mutable ""
+par RingNetwork.R3.local$o[1].channel typename "\"labproject.Link\""
+par RingNetwork.R3.local$o[1].channel disabled false
+attr mutable ""
+par RingNetwork.R3.local$o[1].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R3.local$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R3.local$o[1].channel ber 0
+attr mutable ""
+par RingNetwork.R3.local$o[1].channel per 0
+attr mutable ""
+par RingNetwork.PC7.eth$o.channel typename "\"labproject.Link\""
+par RingNetwork.PC7.eth$o.channel disabled false
+attr mutable ""
+par RingNetwork.PC7.eth$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.PC7.eth$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.PC7.eth$o.channel ber 0
+attr mutable ""
+par RingNetwork.PC7.eth$o.channel per 0
+attr mutable ""
+par RingNetwork.R4.local$o[0].channel typename "\"labproject.Link\""
+par RingNetwork.R4.local$o[0].channel disabled false
+attr mutable ""
+par RingNetwork.R4.local$o[0].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R4.local$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R4.local$o[0].channel ber 0
+attr mutable ""
+par RingNetwork.R4.local$o[0].channel per 0
+attr mutable ""
+par RingNetwork.PC8.eth$o.channel typename "\"labproject.Link\""
+par RingNetwork.PC8.eth$o.channel disabled false
+attr mutable ""
+par RingNetwork.PC8.eth$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.PC8.eth$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.PC8.eth$o.channel ber 0
+attr mutable ""
+par RingNetwork.PC8.eth$o.channel per 0
+attr mutable ""
+par RingNetwork.R4.local$o[1].channel typename "\"labproject.Link\""
+par RingNetwork.R4.local$o[1].channel disabled false
+attr mutable ""
+par RingNetwork.R4.local$o[1].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R4.local$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R4.local$o[1].channel ber 0
+attr mutable ""
+par RingNetwork.R4.local$o[1].channel per 0
+attr mutable ""
+par RingNetwork.controller.toRouters$o[0].channel typename "\"labproject.Link\""
+par RingNetwork.controller.toRouters$o[0].channel disabled false
+attr mutable ""
+par RingNetwork.controller.toRouters$o[0].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.controller.toRouters$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.controller.toRouters$o[0].channel ber 0
+attr mutable ""
+par RingNetwork.controller.toRouters$o[0].channel per 0
+attr mutable ""
+par RingNetwork.R1.ctrl$o.channel typename "\"labproject.Link\""
+par RingNetwork.R1.ctrl$o.channel disabled false
+attr mutable ""
+par RingNetwork.R1.ctrl$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R1.ctrl$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R1.ctrl$o.channel ber 0
+attr mutable ""
+par RingNetwork.R1.ctrl$o.channel per 0
+attr mutable ""
+par RingNetwork.controller.toRouters$o[1].channel typename "\"labproject.Link\""
+par RingNetwork.controller.toRouters$o[1].channel disabled false
+attr mutable ""
+par RingNetwork.controller.toRouters$o[1].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.controller.toRouters$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.controller.toRouters$o[1].channel ber 0
+attr mutable ""
+par RingNetwork.controller.toRouters$o[1].channel per 0
+attr mutable ""
+par RingNetwork.R2.ctrl$o.channel typename "\"labproject.Link\""
+par RingNetwork.R2.ctrl$o.channel disabled false
+attr mutable ""
+par RingNetwork.R2.ctrl$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R2.ctrl$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R2.ctrl$o.channel ber 0
+attr mutable ""
+par RingNetwork.R2.ctrl$o.channel per 0
+attr mutable ""
+par RingNetwork.controller.toRouters$o[2].channel typename "\"labproject.Link\""
+par RingNetwork.controller.toRouters$o[2].channel disabled false
+attr mutable ""
+par RingNetwork.controller.toRouters$o[2].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.controller.toRouters$o[2].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.controller.toRouters$o[2].channel ber 0
+attr mutable ""
+par RingNetwork.controller.toRouters$o[2].channel per 0
+attr mutable ""
+par RingNetwork.R3.ctrl$o.channel typename "\"labproject.Link\""
+par RingNetwork.R3.ctrl$o.channel disabled false
+attr mutable ""
+par RingNetwork.R3.ctrl$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R3.ctrl$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R3.ctrl$o.channel ber 0
+attr mutable ""
+par RingNetwork.R3.ctrl$o.channel per 0
+attr mutable ""
+par RingNetwork.controller.toRouters$o[3].channel typename "\"labproject.Link\""
+par RingNetwork.controller.toRouters$o[3].channel disabled false
+attr mutable ""
+par RingNetwork.controller.toRouters$o[3].channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.controller.toRouters$o[3].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.controller.toRouters$o[3].channel ber 0
+attr mutable ""
+par RingNetwork.controller.toRouters$o[3].channel per 0
+attr mutable ""
+par RingNetwork.R4.ctrl$o.channel typename "\"labproject.Link\""
+par RingNetwork.R4.ctrl$o.channel disabled false
+attr mutable ""
+par RingNetwork.R4.ctrl$o.channel delay 0.001s
+attr mutable ""
+attr unit s
+par RingNetwork.R4.ctrl$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par RingNetwork.R4.ctrl$o.channel ber 0
+attr mutable ""
+par RingNetwork.R4.ctrl$o.channel per 0
+attr mutable ""
+par RingNetwork.R1 typename "\"labproject.Router\""
+par RingNetwork.R1 id 0
+par RingNetwork.R2 typename "\"labproject.Router\""
+par RingNetwork.R2 id 1
+par RingNetwork.R3 typename "\"labproject.Router\""
+par RingNetwork.R3 id 2
+par RingNetwork.R4 typename "\"labproject.Router\""
+par RingNetwork.R4 id 3
+par RingNetwork.PC1 typename "\"labproject.PC\""
+par RingNetwork.PC1 pcId 0
+par RingNetwork.PC2 typename "\"labproject.PC\""
+par RingNetwork.PC2 pcId 1
+par RingNetwork.PC3 typename "\"labproject.PC\""
+par RingNetwork.PC3 pcId 2
+par RingNetwork.PC4 typename "\"labproject.PC\""
+par RingNetwork.PC4 pcId 3
+par RingNetwork.PC5 typename "\"labproject.PC\""
+par RingNetwork.PC5 pcId 4
+par RingNetwork.PC6 typename "\"labproject.PC\""
+par RingNetwork.PC6 pcId 5
+par RingNetwork.PC7 typename "\"labproject.PC\""
+par RingNetwork.PC7 pcId 6
+par RingNetwork.PC8 typename "\"labproject.PC\""
+par RingNetwork.PC8 pcId 7
+par RingNetwork.controller typename "\"labproject.SDNController\""
+par RingNetwork.controller controllerInstallDelay 0.1s
+attr unit s
+par RingNetwork typename "\"labproject.RingNetwork\""
+par RingNetwork caesarShift 3
+par RingNetwork controllerInstallDelay 0.1s
+attr unit s
+par RingNetwork R1_R2_weight 220
+par RingNetwork R2_R3_weight 1
+par RingNetwork R3_R4_weight 3
+par RingNetwork R4_R1_weight 2
+
